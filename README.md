@@ -9,13 +9,23 @@ Unity のゲームを動かしながら、値を調整したり、テスト用�
 
 ## インストール
 
-Unity の Package Manager で **Install package from git URL** を選び、次の URL を指定します。
+Unity 6000.3 以降で使えます。Package Manager で **Install package from git URL** を選び、次のいずれかの URL を入力します。
+
+**v0.1.0 を指定して導入する（推奨）**
+
+```text
+https://github.com/ggw-yamabato/DebugMenu.git?path=/Packages/jp.ggware.debugmenu#v0.1.0
+```
+
+**main の最新版を試す**
 
 ```text
 https://github.com/ggw-yamabato/DebugMenu.git?path=/Packages/jp.ggware.debugmenu
 ```
 
-ローカルから導入する場合は **Install package from disk** で [package.json](Packages/jp.ggware.debugmenu/package.json) を選びます。Unity 6000.3 以降で使えます。Game Debug と Basic に Input System は不要です。
+インストール時のコミットは `packages-lock.json` に記録されます。更新するときは、使いたいタグの URL または最新版の URL をもう一度入力します。
+
+ローカルから導入する場合は **Install package from disk** で [package.json](Packages/jp.ggware.debugmenu/package.json) を選びます。Game Debug と Basic に Input System は不要です。
 
 **標準では Editor と Development Build でのみ動作します。** 製品ビルドではメニューを生成しません。設定は **Tools → Debug Menu → Settings** で変更できます。[ビルドごとの有効範囲](Packages/jp.ggware.debugmenu/Documentation~/index.md#ビルドごとの有効範囲)
 
