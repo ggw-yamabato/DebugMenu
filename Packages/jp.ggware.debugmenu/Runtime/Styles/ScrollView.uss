@@ -1,0 +1,55 @@
+.debug-menu-root .panel-scroll-view {
+    flex-grow: 1;
+    margin-right: var(--debug-menu-panel-grip-width);
+    /* hidden に変えると長いリストでパネルのヘッダーが縮むため、既存の指定を維持する。 */
+    overflow: scroll;
+}
+
+.debug-menu-root .panel-scroll-view-content {
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: auto;
+    width: 100%;
+}
+
+/* 以下は UI Toolkit の ScrollView 内部のクラスに合わせる。 */
+.debug-menu-root .unity-scroller--vertical {
+    width: var(--debug-menu-scrollbar-size);
+}
+
+.debug-menu-root .unity-scroller__low-button,
+.debug-menu-root .unity-scroller__high-button {
+    width: var(--debug-menu-scrollbar-size);
+    height: var(--debug-menu-scrollbar-size);
+    background-color: var(--debug-menu-scroll-thumb);
+    border-width: 0;
+}
+
+.debug-menu-root .unity-base-slider--vertical {
+    min-width: var(--debug-menu-scrollbar-size);
+    width: var(--debug-menu-scrollbar-size);
+}
+
+.debug-menu-root .unity-base-slider--vertical .unity-base-slider__tracker {
+    background-color: var(--debug-menu-scroll-track);
+    border-width: 0;
+}
+
+.debug-menu-root .unity-base-slider--vertical .unity-base-slider__dragger {
+    background-color: var(--debug-menu-scroll-thumb);
+    border-radius: 4px;
+    border-width: 0;
+    width: var(--debug-menu-scrollbar-thumb-width);
+}
+
+.debug-menu-root .unity-scroller--vertical .unity-base-slider--vertical {
+    margin-top: var(--debug-menu-scrollbar-size);
+    margin-bottom: var(--debug-menu-scrollbar-size);
+}
+
+.debug-menu-root .unity-scroller__low-button:hover,
+.debug-menu-root .unity-scroller__high-button:hover,
+.debug-menu-root .unity-base-slider--vertical:hover .unity-base-slider__dragger,
+.debug-menu-root .unity-base-slider--vertical:focus .unity-base-slider__dragger {
+    background-color: var(--debug-menu-focus-ring);
+}

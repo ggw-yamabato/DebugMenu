@@ -1,0 +1,29 @@
+{
+  "name": "jp.ggware.debugmenu",
+  "displayName": "DebugMenu",
+  "version": "0.1.0",
+  "license": "MIT",
+  "unity": "6000.3",
+  "description": "Debug menu UI for Unity projects.",
+  "author": {
+    "name": "ggware",
+    "url": "https://ggware.jp"
+  },
+  "samples": [
+    {
+      "displayName": "Basic",
+      "description": "Open a Tools panel and log messages from a button and a checkbox.",
+      "path": "Samples~/Basic"
+    },
+    {
+      "displayName": "Game Debug",
+      "description": "Explore a low-poly RPG scene. Edit the hero, switch between field and battle, spawn enemies and change the weather.",
+      "path": "Samples~/GameDebug"
+    },
+    {
+      "displayName": "Input System",
+      "description": "Use F1 or gamepad Select to navigate a registered menu. Requires the Input System package.",
+      "path": "Samples~/InputSystem"
+    }
+  ]
+}

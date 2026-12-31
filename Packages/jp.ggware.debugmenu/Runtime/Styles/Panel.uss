@@ -1,0 +1,103 @@
+.debug-menu-root .panel {
+    background-color: var(--debug-menu-panel-background);
+    flex-grow: 1;
+    flex-direction: column;
+    align-self: flex-start;
+    width: auto;
+    max-width: 100%;
+}
+
+.debug-menu-root .panel-width-guide {
+    width: var(--debug-menu-panel-min-width);
+    max-width: 100%;
+    height: 0;
+}
+
+.debug-menu-root .panel-resize {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: var(--debug-menu-panel-grip-width);
+    align-items: center;
+    justify-content: center;
+    border-left-width: 1px;
+    border-left-color: var(--debug-menu-separator-color);
+}
+
+.debug-menu-root .panel-resize-grip {
+    width: 3px;
+    height: 36px;
+    border-radius: 2px;
+    background-color: var(--debug-menu-scroll-thumb);
+}
+
+.debug-menu-root .panel-resize:hover,
+.debug-menu-root .panel-resize.dragging {
+    background-color: var(--debug-menu-hover-background);
+}
+
+.debug-menu-root .panel-resize:hover .panel-resize-grip,
+.debug-menu-root .panel-resize.dragging .panel-resize-grip {
+    background-color: var(--debug-menu-focus-ring);
+}
+
+.debug-menu-root .panel-header {
+    display: flex;
+    flex-direction: row;
+    flex-shrink: 0;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: var(--debug-menu-panel-grip-width);
+    min-height: 32px;
+    padding: 0 2px;
+}
+
+.debug-menu-root .panel-title {
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    flex-grow: 1;
+    flex-basis: 0;
+    flex-shrink: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.debug-menu-root .back-button,
+.debug-menu-root .close-button {
+    flex-shrink: 0;
+    width: var(--debug-menu-icon-button-size);
+    height: var(--debug-menu-icon-button-size);
+    background-size: var(--debug-menu-icon-size) var(--debug-menu-icon-size);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.debug-menu-root .back-button {
+    background-image: url("../Icons/ico_back.png");
+}
+
+.debug-menu-root .close-button {
+    background-image: url("../Icons/ico_close.png");
+}
+
+.debug-menu-root .panel-filter {
+    flex-shrink: 0;
+    margin: 2px var(--debug-menu-panel-grip-width) 4px 0;
+    padding: 0 6px;
+}
+
+.debug-menu-root .panel-filter-field {
+    margin: 0;
+}
+
+.debug-menu-root .panel-scroll-view-content {
+    padding: 0 4px;
+}
+
+.debug-menu-root .panel-filter-empty {
+    padding: 8px 4px;
+    -unity-text-align: middle-center;
+}

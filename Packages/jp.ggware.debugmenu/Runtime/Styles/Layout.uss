@@ -1,0 +1,31 @@
+.debug-menu-root {
+    color: var(--debug-menu-text-color);
+    font-size: var(--debug-menu-font-size);
+    -unity-text-generator: standard;
+}
+
+.debug-menu-root .screen-menu-container {
+    height: var(--debug-menu-item-height);
+    background-color: var(--debug-menu-bar-background);
+    flex-shrink: 0;
+}
+
+.debug-menu-root .bottom-bar {
+    height: var(--debug-menu-global-bar-height);
+    flex-shrink: 0;
+    flex-direction: row;
+    align-self: stretch;
+}
+
+.debug-menu-root .global-menu-container {
+    background-color: var(--debug-menu-bar-background);
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.debug-menu-root .panel-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}

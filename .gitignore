@@ -1,0 +1,37 @@
+# Unity caches and local preferences
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+/Recordings/
+/UIElementsSchema/
+/UIElementsSchema.meta
+
+# Player builds and test output
+/[Bb]uild/
+/[Bb]uilds/
+/TestResults/
+# Temporary scenes created by the Unity PlayMode test runner
+/Assets/InitTestScene????????-????-????-????-????????????.unity
+/Assets/InitTestScene????????-????-????-????-????????????.unity.meta
+*.apk
+*.aab
+*.unitypackage
+
+# Generated IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.slnx.meta
+*.suo
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,99 @@
+.debug-menu-root .list-box,
+.debug-menu-root .combo-box {
+    margin: 4px var(--debug-menu-item-margin);
+    flex-shrink: 0;
+}
+
+.debug-menu-root .selection-label {
+    margin: 0 0 4px 0;
+    padding: 0 var(--debug-menu-item-padding-x);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.debug-menu-root .combo-trigger {
+    border-width: 1px;
+    border-radius: 4px;
+}
+
+.debug-menu-root .combo-trigger,
+.debug-menu-root .selection-option {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.debug-menu-root .combo-trigger {
+    margin: 0;
+    height: var(--debug-menu-value-height);
+}
+
+.debug-menu-root .combo-trigger > Label,
+.debug-menu-root .selection-option > Label {
+    flex-grow: 1;
+    min-width: 0;
+    -unity-text-align: middle-left;
+}
+
+.debug-menu-root .combo-arrow {
+    width: var(--debug-menu-toggle-icon-size);
+    height: var(--debug-menu-toggle-icon-size);
+    flex-shrink: 0;
+    margin: 0 4px;
+    background-image: url("../Icons/ico_expanded.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* 選択済みの印はフォーカスが移動しても残す。 */
+.debug-menu-root .selection-mark {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    margin: 0 8px 0 2px;
+    border-radius: 5px;
+    border-width: 1px;
+    border-color: var(--debug-menu-slider-track);
+}
+
+.debug-menu-root .selection-option.selected .selection-mark {
+    background-color: var(--debug-menu-focus-ring);
+    border-color: var(--debug-menu-focus-ring);
+}
+
+.debug-menu-root .selection-option.selected > Label {
+    color: var(--debug-menu-focus-ring);
+    -unity-font-style: bold;
+}
+
+.debug-menu-root .combo-popup {
+    position: absolute;
+    width: 280px;
+    padding: 10px;
+}
+
+.debug-menu-root .combo-popup .popup-scroll {
+    /* 標準サイズで候補8件分（高さ28px、上下余白各2px）。 */
+    max-height: 256px;
+    background-color: var(--debug-menu-input-background);
+}
+
+.debug-menu-root .combo-popup .popup-actions {
+    margin-top: 8px;
+}
+
+.debug-menu-root .selection-body {
+    min-height: 0;
+    flex-shrink: 1;
+}
+
+.debug-menu-root .combo-search {
+    margin: 0 0 6px 0;
+}
+
+.debug-menu-root .combo-empty {
+    padding: 8px 4px;
+    -unity-text-align: middle-center;
+}

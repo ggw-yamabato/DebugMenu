@@ -1,0 +1,11 @@
+{
+  "name": "GGW.DebugMenu.Editor",
+  "rootNamespace": "ggw.DebugMenu.Editor",
+  "references": [
+    "GGW.DebugMenu"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}

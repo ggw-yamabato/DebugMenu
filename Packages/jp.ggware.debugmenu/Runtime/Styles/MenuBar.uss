@@ -1,0 +1,29 @@
+.debug-menu-root .menu-bar {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.debug-menu-root .menu-bar-items {
+    flex-direction: row;
+}
+
+.debug-menu-root .menu-bar .button {
+    margin-top: 0;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.debug-menu-root .global-menu-container .menu-bar .button {
+    height: 100%;
+}
+
+.debug-menu-root .menu-hide {
+    flex-shrink: 0;
+    width: var(--debug-menu-global-bar-height);
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    border-right-color: var(--debug-menu-separator-color);
+    background-color: var(--debug-menu-bar-background);
+    color: var(--debug-menu-focus-ring);
+}

@@ -1,0 +1,143 @@
+.debug-menu-root .value-container {
+    display: flex;
+    flex-direction: column;
+    margin: 4px var(--debug-menu-item-margin);
+}
+
+.debug-menu-root .value-label-container {
+    margin-bottom: 4px;
+    padding-left: var(--debug-menu-item-padding-x);
+}
+
+.debug-menu-root .value-label {
+    margin: 0;
+    padding: 0;
+}
+
+.debug-menu-root .value-input-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: var(--debug-menu-item-padding-x);
+}
+
+.debug-menu-root .value-slider {
+    flex-grow: 1;
+    height: var(--debug-menu-item-height);
+    min-height: var(--debug-menu-item-height);
+    margin: 0;
+    align-self: center;
+}
+
+.debug-menu-root .value-slider .unity-base-slider__drag-container {
+    height: 100%;
+}
+
+.debug-menu-root .value-slider .unity-base-slider__tracker {
+    background-color: var(--debug-menu-slider-track);
+    border-width: 0;
+    height: 4px;
+    align-self: center;
+}
+
+.debug-menu-root .value-slider .unity-base-slider__dragger {
+    background-color: var(--debug-menu-control-fill);
+    border-width: 1px;
+    border-color: var(--debug-menu-input-background);
+    border-radius: 6px;
+    width: var(--debug-menu-slider-dragger-size);
+    height: var(--debug-menu-slider-dragger-size);
+    margin-top: var(--debug-menu-slider-dragger-offset-y);
+}
+
+.debug-menu-root .value-slider:focus .unity-base-slider__dragger {
+    background-color: var(--debug-menu-focus-ring);
+}
+
+/* 操作領域は行全体の高さを保ち、背景とフォーカス枠は内側に描画する。 */
+.debug-menu-root .menu-control.value-display {
+    width: var(--debug-menu-value-width);
+    height: var(--debug-menu-value-height);
+    background-color: transparent;
+    border-width: 0;
+    padding: 3px 0 3px var(--debug-menu-item-padding-x);
+}
+
+/* 大きい整数は桁数に合わせて数値欄を広げる。 */
+.debug-menu-root .value-integer {
+    flex-wrap: wrap;
+}
+
+.debug-menu-root .value-integer .value-slider {
+    flex-basis: 64px;
+}
+
+.debug-menu-root .value-integer .value-display {
+    width: auto;
+    min-width: var(--debug-menu-value-width);
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.debug-menu-root .value-text {
+    flex-grow: 1;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border-width: 1px;
+    border-radius: 3px;
+    -unity-text-align: middle-center;
+}
+
+.debug-menu-root .value-input-popup {
+    position: absolute;
+    width: var(--debug-menu-value-popup-width);
+    padding: 10px;
+}
+
+.debug-menu-root .value-input-popup .popup-actions {
+    margin-top: 8px;
+}
+
+.debug-menu-root .value-input-popup .popup-title {
+    margin-bottom: 6px;
+    font-size: var(--debug-menu-value-title-size);
+}
+
+.debug-menu-root .value-input-compact {
+    padding: 4px 8px;
+}
+
+.debug-menu-root .value-input-compact .popup-title {
+    margin-bottom: 2px;
+}
+
+.debug-menu-root .value-input-compact .popup-actions {
+    margin-top: 4px;
+}
+
+.debug-menu-root .value-input-error {
+    margin: 4px 0 0 0;
+    padding: 0;
+    color: var(--debug-menu-error-color);
+}
+
+.debug-menu-root .value-input-popup-field {
+    margin: 0;
+    height: var(--debug-menu-popup-field-height);
+    min-height: var(--debug-menu-popup-field-height);
+    color: var(--debug-menu-text-color);
+    font-size: var(--debug-menu-font-size-large);
+    -unity-text-align: middle-center;
+}
+
+.debug-menu-root .value-input-popup-field .unity-base-text-field__input {
+    color: var(--debug-menu-text-color);
+    background-color: var(--debug-menu-input-background);
+    border-color: var(--debug-menu-focus-ring);
+    border-radius: 3px;
+    padding: 0 4px;
+    -unity-text-align: middle-center;
+    --unity-cursor-color: var(--debug-menu-text-color);
+    --unity-selection-color: var(--debug-menu-selection-color);
+}

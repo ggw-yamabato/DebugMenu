@@ -1,0 +1,72 @@
+.vale-hud {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    align-items: center;
+    justify-content: center;
+    color: #fff8e1;
+    -unity-font-style: bold;
+}
+.vale-stats {
+    position: absolute;
+    top: 56px;
+    right: 20px;
+    width: 252px;
+    max-width: 46%;
+    background-color: rgba(14, 34, 49, 0.9);
+    border-radius: 8px;
+    padding: 10px 16px 14px;
+    border-left-width: 3px;
+    border-left-color: #ffca57;
+}
+.vale-area {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #ffdc81;
+}
+.vale-row {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 5px;
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+.vale-coins {
+    color: #ffdc81;
+}
+.vale-track {
+    height: 7px;
+    background-color: #091d2c;
+    border-radius: 4px;
+}
+.vale-hp {
+    height: 100%;
+    background-color: #ff6661;
+    border-radius: 4px;
+}
+.vale-title {
+    align-items: center;
+    background-color: rgba(14, 34, 49, 0.9);
+    padding: 18px 40px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-color: #ffca57;
+}
+.vale-logo {
+    font-size: 40px;
+    letter-spacing: 4px;
+    color: #ffdc81;
+}
+.vale-help {
+    font-size: 16px;
+}
+.vale-navigation .button {
+    min-width: 76px;
+}
+.vale-navigation .button > Label {
+    -unity-text-align: middle-center;
+    text-overflow: clip;
+    overflow: visible;
+}

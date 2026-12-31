@@ -1,0 +1,117 @@
+.debug-menu-root {
+    /* 文字と配色 */
+    --debug-menu-font-size: 12px;
+    --debug-menu-label-size: 11px;
+    --debug-menu-color-number-width: 36px;
+    --debug-menu-font-size-large: 18px;
+    --debug-menu-popup-title-size: 15px;
+    --debug-menu-popup-message-size: 14px;
+    --debug-menu-value-title-size: 13px;
+    --debug-menu-text-color: #f3f7fa;
+    --debug-menu-bar-background: rgba(18, 25, 32, 0.94);
+    --debug-menu-panel-background: rgba(24, 32, 40, 0.88);
+    --debug-menu-button-background: #374956;
+    --debug-menu-separator-color: #495862;
+
+    /* フォーカス枠はホバー中・押下中も残す。 */
+    --debug-menu-focus-ring: #80ebbd;
+    --debug-menu-focus-background: #21483d;
+    --debug-menu-hover-background: #30554e;
+    --debug-menu-pressed-background: #11674e;
+    --debug-menu-slider-track: #788992;
+    --debug-menu-control-fill: #e5eef0;
+    --debug-menu-scroll-track: #202c35;
+    --debug-menu-scroll-thumb: #788992;
+    --debug-menu-backdrop: rgba(3, 8, 13, 0.62);
+    --debug-menu-error-color: #ffb6a5;
+    --debug-menu-popup-background: #182028;
+    --debug-menu-input-background: #10171d;
+    --debug-menu-selection-color: rgba(72, 193, 144, 0.38);
+
+    /* パネルと操作項目 */
+    --debug-menu-panel-min-width: 240px;
+    --debug-menu-panel-grip-width: 12px;
+    --debug-menu-item-height: 28px;
+    --debug-menu-global-bar-height: 36px;
+    --debug-menu-item-margin: 2px;
+    --debug-menu-item-padding-x: 4px;
+    --debug-menu-icon-button-size: 24px;
+    --debug-menu-icon-size: 16px;
+    --debug-menu-checkmark-size: 16px;
+    --debug-menu-toggle-icon-size: 12px;
+
+    /* スクロールと数値入力 */
+    --debug-menu-scrollbar-size: 14px;
+    --debug-menu-scrollbar-thumb-width: 8px;
+    --debug-menu-slider-dragger-size: 12px;
+    --debug-menu-slider-dragger-offset-y: -7px;
+    --debug-menu-value-width: 50px;
+    --debug-menu-value-height: var(--debug-menu-item-height);
+    --debug-menu-value-popup-width: 224px;
+    --debug-menu-popup-field-height: 40px;
+}
+
+/* フォントサイズを変えても、本文・見出し・数値入力の大きさの差を保つ。 */
+.debug-menu-root.debug-menu-font-10 {
+    --debug-menu-font-size: 10px;
+    --debug-menu-label-size: 10px;
+    --debug-menu-color-number-width: 30px;
+    --debug-menu-font-size-large: 16px;
+    --debug-menu-popup-title-size: 13px;
+    --debug-menu-popup-message-size: 12px;
+    --debug-menu-value-title-size: 11px;
+    --debug-menu-item-height: 26px;
+    --debug-menu-global-bar-height: 34px;
+}
+
+.debug-menu-root.debug-menu-font-14 {
+    --debug-menu-font-size: 14px;
+    --debug-menu-label-size: 13px;
+    --debug-menu-color-number-width: 42px;
+    --debug-menu-font-size-large: 20px;
+    --debug-menu-popup-title-size: 17px;
+    --debug-menu-popup-message-size: 16px;
+    --debug-menu-value-title-size: 15px;
+    --debug-menu-item-height: 30px;
+    --debug-menu-global-bar-height: 38px;
+    --debug-menu-value-width: 58px;
+}
+
+.debug-menu-root.debug-menu-font-16 {
+    --debug-menu-font-size: 16px;
+    --debug-menu-label-size: 15px;
+    --debug-menu-color-number-width: 48px;
+    --debug-menu-font-size-large: 22px;
+    --debug-menu-popup-title-size: 19px;
+    --debug-menu-popup-message-size: 18px;
+    --debug-menu-value-title-size: 17px;
+    --debug-menu-item-height: 32px;
+    --debug-menu-global-bar-height: 40px;
+    --debug-menu-value-width: 66px;
+}
+
+.debug-menu-root.debug-menu-font-18 {
+    --debug-menu-font-size: 18px;
+    --debug-menu-label-size: 17px;
+    --debug-menu-color-number-width: 54px;
+    --debug-menu-font-size-large: 24px;
+    --debug-menu-popup-title-size: 21px;
+    --debug-menu-popup-message-size: 20px;
+    --debug-menu-value-title-size: 19px;
+    --debug-menu-item-height: 34px;
+    --debug-menu-global-bar-height: 42px;
+    --debug-menu-value-width: 74px;
+}
+
+.debug-menu-root.debug-menu-font-20 {
+    --debug-menu-font-size: 20px;
+    --debug-menu-label-size: 19px;
+    --debug-menu-color-number-width: 60px;
+    --debug-menu-font-size-large: 26px;
+    --debug-menu-popup-title-size: 23px;
+    --debug-menu-popup-message-size: 22px;
+    --debug-menu-value-title-size: 21px;
+    --debug-menu-item-height: 36px;
+    --debug-menu-global-bar-height: 44px;
+    --debug-menu-value-width: 82px;
+}

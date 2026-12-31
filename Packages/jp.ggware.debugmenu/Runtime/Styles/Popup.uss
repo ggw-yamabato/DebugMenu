@@ -1,0 +1,78 @@
+.debug-menu-root .popup-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--debug-menu-backdrop);
+}
+
+.debug-menu-root .popup-card {
+    width: 360px;
+    max-width: 94%;
+    max-height: 94%;
+    padding: 16px;
+    background-color: var(--debug-menu-popup-background);
+    border-width: 1px;
+    border-color: var(--debug-menu-separator-color);
+    border-radius: 8px;
+}
+
+.debug-menu-root .popup-title {
+    margin: 0 0 8px 0;
+    padding: 0;
+    flex-shrink: 0;
+    font-size: var(--debug-menu-popup-title-size);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.debug-menu-root .popup-scroll {
+    flex-grow: 0;
+    flex-shrink: 1;
+    min-height: 0;
+}
+
+.debug-menu-root .popup-message {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    font-size: var(--debug-menu-popup-message-size);
+}
+
+.debug-menu-root .popup-actions {
+    margin-top: 16px;
+    flex-direction: row;
+    flex-shrink: 0;
+    justify-content: flex-end;
+}
+
+.debug-menu-root .popup-actions .menu-control {
+    min-height: 32px;
+    height: var(--debug-menu-item-height);
+    flex-shrink: 1;
+    min-width: 68px;
+    margin: 0;
+    padding: 0 12px;
+    background-color: var(--debug-menu-scroll-track);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.debug-menu-root .popup-actions .popup-confirm {
+    margin-left: 8px;
+    background-color: var(--debug-menu-pressed-background);
+}
+
+.debug-menu-root .popup-actions .menu-control:hover {
+    background-color: var(--debug-menu-hover-background);
+}
+
+.debug-menu-root .popup-actions .menu-control:active {
+    background-color: var(--debug-menu-focus-background);
+}

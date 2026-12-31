@@ -1,0 +1,49 @@
+.debug-menu-root .group-container {
+    display: flex;
+    flex-direction: column;
+    margin: 2px 0;
+}
+
+.debug-menu-root .group-toggle-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0;
+    padding-left: var(--debug-menu-item-padding-x);
+}
+
+.debug-menu-root .group-toggle-button {
+    display: flex;
+    align-items: center;
+    height: var(--debug-menu-item-height);
+    margin: 0;
+    padding: 0 var(--debug-menu-item-padding-x);
+    flex-grow: 1;
+    -unity-text-align: middle-left;
+}
+
+.debug-menu-root .group-toggle-icon {
+    flex-shrink: 0;
+    width: var(--debug-menu-toggle-icon-size);
+    height: var(--debug-menu-toggle-icon-size);
+    margin-left: var(--debug-menu-item-padding-x);
+    margin-right: 4px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.debug-menu-root .group-toggle-icon.collapsed {
+    background-image: url("../Icons/ico_collapsed.png");
+}
+
+.debug-menu-root .group-toggle-icon.expanded {
+    background-image: url("../Icons/ico_expanded.png");
+}
+
+.debug-menu-root .group-content-container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 16px;
+    margin-bottom: 4px;
+}

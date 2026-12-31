@@ -1,0 +1,117 @@
+/* 枠の幅を固定し、操作状態の変化で項目の位置を動かさない。 */
+.debug-menu-root .menu-control {
+    color: var(--debug-menu-text-color);
+    background-color: transparent;
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: 3px;
+}
+
+/* パネルのボタンは通常時も背景を表示し、操作中の色は共通ルールを優先する。 */
+.debug-menu-root .panel-scroll-view-content > .button,
+.debug-menu-root .group-content-container > .button {
+    background-color: var(--debug-menu-button-background);
+}
+
+.debug-menu-root .value-text,
+.debug-menu-root .combo-trigger,
+.debug-menu-root .color-trigger {
+    background-color: var(--debug-menu-input-background);
+    border-color: var(--debug-menu-separator-color);
+}
+
+.debug-menu-root .value-display:focus > .value-text,
+.debug-menu-root .menu-control:focus {
+    border-color: var(--debug-menu-focus-ring);
+    background-color: var(--debug-menu-focus-background);
+}
+
+.debug-menu-root .value-display:hover > .value-text,
+.debug-menu-root .menu-control:hover {
+    background-color: var(--debug-menu-hover-background);
+}
+
+.debug-menu-root .value-display:active > .value-text,
+.debug-menu-root .menu-control:active,
+.debug-menu-root .menu-control.active {
+    background-color: var(--debug-menu-pressed-background);
+}
+
+.debug-menu-root .button,
+.debug-menu-root .checkbox {
+    height: var(--debug-menu-item-height);
+    margin: var(--debug-menu-item-margin);
+    flex-basis: auto;
+    -unity-text-align: middle-left;
+}
+
+.debug-menu-root .button {
+    justify-content: center;
+    padding: 0 var(--debug-menu-item-padding-x);
+}
+
+.debug-menu-root .button > Label {
+    color: var(--debug-menu-text-color);
+    margin: 0;
+    padding: 0;
+}
+
+.debug-menu-root .button > Label,
+.debug-menu-root .checkbox .unity-toggle__text,
+.debug-menu-root .label,
+.debug-menu-root .value-label,
+.debug-menu-root .group-toggle-button {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.debug-menu-root .checkbox {
+    padding-left: var(--debug-menu-item-padding-x);
+}
+
+.debug-menu-root .checkbox .unity-toggle__checkmark {
+    background-color: var(--debug-menu-control-fill);
+    border-color: var(--debug-menu-control-fill);
+    width: var(--debug-menu-checkmark-size);
+    height: var(--debug-menu-checkmark-size);
+    margin-right: 4px;
+    background-size: var(--debug-menu-checkmark-size) var(--debug-menu-checkmark-size);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.debug-menu-root .checkbox:checked .unity-toggle__checkmark {
+    background-color: var(--debug-menu-focus-ring);
+    border-color: var(--debug-menu-focus-ring);
+}
+
+.debug-menu-root .label {
+    font-size: var(--debug-menu-label-size);
+    -unity-font-style: bold;
+    margin: 4px var(--debug-menu-item-margin);
+    padding-left: var(--debug-menu-item-padding-x);
+}
+
+.debug-menu-root .separator {
+    height: 1px;
+    background-color: var(--debug-menu-separator-color);
+    margin: 6px var(--debug-menu-item-margin);
+}
+
+.debug-menu-root .menu-search {
+    height: var(--debug-menu-value-height);
+    flex-shrink: 0;
+    padding: 0;
+    border-color: var(--debug-menu-separator-color);
+    background-color: var(--debug-menu-input-background);
+}
+
+.debug-menu-root .menu-search .unity-base-text-field__input {
+    padding: 0 6px 0 26px;
+    color: var(--debug-menu-text-color);
+    background-color: transparent;
+    border-width: 0;
+    --unity-cursor-color: var(--debug-menu-focus-ring);
+    --unity-selection-color: var(--debug-menu-selection-color);
+}

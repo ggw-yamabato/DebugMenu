@@ -1,0 +1,152 @@
+.debug-menu-root .color-picker {
+    flex-shrink: 0;
+    margin: 4px var(--debug-menu-item-margin);
+}
+
+.debug-menu-root .color-caption {
+    margin: 0 0 4px 0;
+    padding: 0 var(--debug-menu-item-padding-x);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.debug-menu-root .color-trigger {
+    margin: 0;
+    height: var(--debug-menu-value-height);
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.debug-menu-root .color-swatch {
+    width: 28px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-right: 8px;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.debug-menu-root .color-popup {
+    position: absolute;
+    width: 312px;
+    padding: 12px;
+}
+
+.debug-menu-root .color-popup .popup-actions {
+    margin-top: 10px;
+}
+
+.debug-menu-root .color-code-row {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-bottom: 6px;
+}
+
+.debug-menu-root .color-code-row .color-swatch {
+    width: 18%;
+    height: 28px;
+    margin-right: 0;
+}
+
+.debug-menu-root .color-hex {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    min-height: 30px;
+    height: var(--debug-menu-item-height);
+    margin: 0 0 0 8px;
+    padding: 0;
+    border-color: var(--debug-menu-separator-color);
+}
+
+.debug-menu-root .color-hex .unity-base-text-field__input {
+    -unity-text-align: middle-center;
+    color: var(--debug-menu-text-color);
+    background-color: var(--debug-menu-input-background);
+    border-width: 0;
+    --unity-cursor-color: var(--debug-menu-focus-ring);
+    --unity-selection-color: var(--debug-menu-selection-color);
+}
+
+.debug-menu-root .color-error {
+    color: var(--debug-menu-error-color);
+    white-space: normal;
+    margin: 0 0 6px 0;
+}
+
+.debug-menu-root .color-plane {
+    height: 128px;
+    flex-shrink: 0;
+    margin: 5px 6px 7px 6px;
+}
+
+.debug-menu-root .color-cursor {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    margin-top: -6px;
+    border-width: 1px;
+    border-radius: 6px;
+    border-color: black;
+}
+
+.debug-menu-root .color-cursor > VisualElement {
+    flex-grow: 1;
+    border-width: 2px;
+    border-radius: 5px;
+    border-color: white;
+}
+
+.debug-menu-root .color-channel {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    min-height: 27px;
+    height: var(--debug-menu-item-height);
+}
+
+.debug-menu-root .color-channel > Label {
+    margin: 0;
+    padding: 0;
+    min-width: 12px;
+    width: var(--debug-menu-font-size);
+}
+
+.debug-menu-root .color-channel .color-number {
+    width: var(--debug-menu-color-number-width);
+    flex-shrink: 0;
+    -unity-text-align: middle-right;
+}
+
+.debug-menu-root .color-slider {
+    flex-grow: 1;
+    min-width: 0;
+    height: 100%;
+    margin: 0 3px;
+    padding: 0 4px;
+}
+
+.debug-menu-root .color-slider .unity-base-slider__drag-container {
+    height: 100%;
+}
+
+.debug-menu-root .color-slider .unity-base-slider__tracker {
+    height: 12px;
+    align-self: center;
+    border-width: 0;
+    background-color: transparent;
+}
+
+.debug-menu-root .color-slider .unity-base-slider__dragger {
+    width: 8px;
+    height: 18px;
+    margin-top: -9px;
+    background-color: white;
+    border-width: 1px;
+    border-radius: 3px;
+    border-color: var(--debug-menu-input-background);
+}
